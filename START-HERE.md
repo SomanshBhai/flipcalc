@@ -32,31 +32,21 @@ Open that link in Chrome. Check the site looks okay. Click 2–3 tools.
 
 To stop: press `Ctrl+C` in the PowerShell window.
 
-## Step 3 — Put the code on GitHub (free backup)
+## Step 3 — GitHub ✅ DONE
 
-Good news: the Git repo is already made and committed on this PC
-(commit `1cbf6ae`, branch `main`, 41 files). `node_modules` and `.next`
-are safely ignored. You only need to connect it to GitHub:
+Already done for you. Your code is live at:
 
-1. Go to https://github.com and log in.
-2. Click **+** (top right) → **New repository**.
-3. Name it `flipcalc`. Keep it Public. **Do not** tick "add a README".
-   Click **Create repository**.
-4. Copy the repo address from that page. It looks like:
-   `https://github.com/YOURNAME/flipcalc.git`
-5. In the PowerShell window (stop the dev server first with `Ctrl+C`),
-   copy-paste these lines, replacing YOURNAME with your GitHub username:
+**https://github.com/SomanshBhai/flipcalc** (public, branch `main`)
+
+`node_modules` and `.next` were correctly left out (see `.gitignore`).
+If you change code later, update GitHub with:
 
 ```powershell
 cd "D:\flipcalc"
-git remote add origin https://github.com/YOURNAME/flipcalc.git
-git push -u origin main
+git add .
+git commit -m "what you changed"
+git push
 ```
-
-6. If GitHub asks you to log in, a browser window opens — log in there.
-   Refresh the GitHub repo page. You should see `app`, `components`, etc.
-
-Now your code is safe online. This takes 5 minutes.
 
 ## Step 4 — Put the site live on Vercel (free)
 
