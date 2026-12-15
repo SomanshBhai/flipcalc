@@ -65,7 +65,7 @@ https://vercel.com/somansh-bhai/flipcalc/deployments
 - [x] Code uploaded to GitHub (SomanshBhai/flipcalc)
 - [x] Vercel project created + Git connected
 - [ ] Live link opens on your phone also — check https://flipcalc-chi.vercel.app
-- [ ] Search Console sitemap submitted
+- [x] Search Console sitemap submitted (15 Dec 2026 — Success, 24 pages discovered)
 
 If Deploy fails: read the red text on Vercel, copy it, and ask for help.
 Do not keep clicking randomly.
