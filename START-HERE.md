@@ -34,9 +34,9 @@ To stop: press `Ctrl+C` in the PowerShell window.
 
 ## Step 3 — Put the code on GitHub (free backup)
 
-Do **not** drag folders into the browser — `node_modules` and `.next` are
-huge and GitHub will reject them. There is a `.gitignore` file that skips
-them automatically. Use these commands instead (Git is already installed):
+Good news: the Git repo is already made and committed on this PC
+(commit `1cbf6ae`, branch `main`, 41 files). `node_modules` and `.next`
+are safely ignored. You only need to connect it to GitHub:
 
 1. Go to https://github.com and log in.
 2. Click **+** (top right) → **New repository**.
@@ -44,15 +44,11 @@ them automatically. Use these commands instead (Git is already installed):
    Click **Create repository**.
 4. Copy the repo address from that page. It looks like:
    `https://github.com/YOURNAME/flipcalc.git`
-5. In the same PowerShell window (stop the dev server first with `Ctrl+C`),
+5. In the PowerShell window (stop the dev server first with `Ctrl+C`),
    copy-paste these lines, replacing YOURNAME with your GitHub username:
 
 ```powershell
 cd "D:\flipcalc"
-git init
-git add .
-git commit -m "FlipCalc first version"
-git branch -M main
 git remote add origin https://github.com/YOURNAME/flipcalc.git
 git push -u origin main
 ```
