@@ -30,7 +30,7 @@ export default function CompareFeesPage() {
       <WebAppSchema
         name="Compare marketplace fees"
         description="Compare what the same item would keep after fees on eBay, Depop, Mercari, Poshmark, Etsy, Vinted, Amazon and Shopify."
-        url="https://flipcalc.vercel.app/compare-fees"
+        url="https://flipcalc-chi.vercel.app/compare-fees"
       />
 
       <ToolHeader

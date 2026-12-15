@@ -1,6 +1,6 @@
 import { marketplaces } from "@/lib/marketplaces";
 
-const BASE = "https://flipcalc.vercel.app";
+const BASE = "https://flipcalc-chi.vercel.app";
 const LAST_MODIFIED = new Date("2026-12-15");
 
 export default function sitemap() {

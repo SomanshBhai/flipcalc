@@ -29,7 +29,7 @@ export default function GstCalculatorPage() {
       <WebAppSchema
         name="GST calculator"
         description="Add GST to an amount or extract the base price from a GST-inclusive amount, with CGST, SGST and IGST split for invoices."
-        url="https://flipcalc.vercel.app/gst-calculator"
+        url="https://flipcalc-chi.vercel.app/gst-calculator"
       />
 
       <ToolHeader

@@ -29,7 +29,7 @@ export default function DiscordTimestampPage() {
       <WebAppSchema
         name="Discord timestamp generator"
         description={"Generate Discord timestamp codes like <t:unix:F> for a chosen date and time, displayed correctly in every timezone."}
-        url="https://flipcalc.vercel.app/discord-timestamp-generator"
+        url="https://flipcalc-chi.vercel.app/discord-timestamp-generator"
       />
 
       <ToolHeader

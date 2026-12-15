@@ -53,7 +53,7 @@ export default async function FeeCalculatorPage({ params }) {
       <WebAppSchema
         name={`${config.name} fee calculator`}
         description={description}
-        url={`https://flipcalc.vercel.app/fee-calculator/${config.slug}`}
+        url={`https://flipcalc-chi.vercel.app/fee-calculator/${config.slug}`}
       />
 
       <ToolHeader

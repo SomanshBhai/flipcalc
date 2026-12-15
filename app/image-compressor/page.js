@@ -29,7 +29,7 @@ export default function ImageCompressorPage() {
       <WebAppSchema
         name="Image compressor"
         description="Compress images locally in the browser. Files are never uploaded to a server."
-        url="https://flipcalc.vercel.app/image-compressor"
+        url="https://flipcalc-chi.vercel.app/image-compressor"
       />
 
       <ToolHeader

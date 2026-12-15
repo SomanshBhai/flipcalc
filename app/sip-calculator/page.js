@@ -29,7 +29,7 @@ export default function SipCalculatorPage() {
       <WebAppSchema
         name="SIP calculator"
         description="Estimate the future value of a monthly SIP at an assumed return, showing invested amount and estimated gains separately."
-        url="https://flipcalc.vercel.app/sip-calculator"
+        url="https://flipcalc-chi.vercel.app/sip-calculator"
       />
 
       <ToolHeader

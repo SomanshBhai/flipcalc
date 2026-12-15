@@ -25,7 +25,7 @@ export default function JsonFormatterPage() {
       <WebAppSchema
         name="JSON formatter"
         description="Format, validate and minify JSON locally in the browser, with an error message when the JSON is invalid."
-        url="https://flipcalc.vercel.app/json-formatter"
+        url="https://flipcalc-chi.vercel.app/json-formatter"
       />
 
       <ToolHeader

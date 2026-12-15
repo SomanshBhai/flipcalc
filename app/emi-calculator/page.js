@@ -29,7 +29,7 @@ export default function EmiCalculatorPage() {
       <WebAppSchema
         name="EMI calculator"
         description="Calculate monthly EMI, total interest and total payable for a loan, with a year-by-year breakup."
-        url="https://flipcalc.vercel.app/emi-calculator"
+        url="https://flipcalc-chi.vercel.app/emi-calculator"
       />
 
       <ToolHeader

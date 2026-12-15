@@ -4,7 +4,7 @@ export default function robots() {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://flipcalc.vercel.app/sitemap.xml",
-    host: "https://flipcalc.vercel.app",
+    sitemap: "https://flipcalc-chi.vercel.app/sitemap.xml",
+    host: "https://flipcalc-chi.vercel.app",
   };
 }

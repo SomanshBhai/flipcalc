@@ -29,7 +29,7 @@ export default function PercentageCalculatorPage() {
       <WebAppSchema
         name="Percentage calculator"
         description="Calculate a percentage of a number, percentage increase or decrease, and discounts."
-        url="https://flipcalc.vercel.app/percentage-calculator"
+        url="https://flipcalc-chi.vercel.app/percentage-calculator"
       />
 
       <ToolHeader

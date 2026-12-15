@@ -2,7 +2,7 @@ import "./globals.css";
 import Link from "next/link";
 
 export const metadata = {
-  metadataBase: new URL("https://flipcalc.vercel.app"),
+  metadataBase: new URL("https://flipcalc-chi.vercel.app"),
   title: {
     default: "FlipCalc — small calculators for people who sell things online",
     template: "%s | FlipCalc",
@@ -26,7 +26,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://flipcalc.vercel.app",
+    url: "https://flipcalc-chi.vercel.app",
     siteName: "FlipCalc",
     title: "FlipCalc — small calculators for people who sell things online",
     description:

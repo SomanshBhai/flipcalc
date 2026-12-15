@@ -29,7 +29,7 @@ export default function YoutubeTitleCheckerPage() {
       <WebAppSchema
         name="YouTube title checker"
         description="Check a YouTube title for length, caps, punctuation clutter and repetition before uploading."
-        url="https://flipcalc.vercel.app/youtube-title-checker"
+        url="https://flipcalc-chi.vercel.app/youtube-title-checker"
       />
 
       <ToolHeader

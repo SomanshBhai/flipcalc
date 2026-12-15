@@ -55,7 +55,7 @@ Option A — from a GitHub repo (recommended, so you have a backup):
 3. Click **Add New → Project**, choose the repository, click **Import**.
 4. Leave the framework preset as Next.js. Do not add environment variables.
 5. Click **Deploy**. Wait 1–2 minutes.
-6. Your site is live at a URL like `flipcalc.vercel.app`.
+6. Your site is live at a URL like `flipcalc-chi.vercel.app`.
 
 Later changes: every time you push a commit to GitHub, Vercel redeploys
 automatically.
@@ -66,14 +66,14 @@ the long run — do Option A if you can.
 
 ## After deploying: the domain
 
-The site currently uses `https://flipcalc.vercel.app` in three places:
+The site currently uses `https://flipcalc-chi.vercel.app` in three places:
 
 1. `app/layout.js` — `metadataBase` and the OpenGraph URL
 2. `app/sitemap.js` — the `BASE` constant
 3. `app/robots.js` — `sitemap` and `host`
 
 If you later connect your own domain (e.g. `flipcalc.com`), replace
-`https://flipcalc.vercel.app` with your domain in those three files, then
+`https://flipcalc-chi.vercel.app` with your domain in those three files, then
 commit and push. Vercel will redeploy.
 
 Connecting a domain is optional and costs money (~₹700–1,000/year). Skip it
@@ -84,7 +84,7 @@ add your domain → follow the DNS instructions your registrar gives you.
 
 1. Go to https://search.google.com/search-console and sign in.
 2. Click **Add property** → choose **URL prefix** → enter
-   `https://flipcalc.vercel.app`.
+   `https://flipcalc-chi.vercel.app`.
 3. Verify ownership the way it offers (usually a DNS record or an HTML
    file — follow the on-screen steps).
 4. In the left menu click **Sitemaps**, enter `sitemap.xml`, click Submit.
@@ -93,7 +93,7 @@ add your domain → follow the DNS instructions your registrar gives you.
 
 Be patient: indexing and first clicks commonly take 2–6 weeks. That is
 normal, not a sign anything is broken. Search for
-`site:flipcalc.vercel.app` on Google once a week to see what is indexed.
+`site:flipcalc-chi.vercel.app` on Google once a week to see what is indexed.
 
 ## Updating marketplace fees
 

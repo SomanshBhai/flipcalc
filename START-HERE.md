@@ -48,23 +48,24 @@ git commit -m "what you changed"
 git push
 ```
 
-## Step 4 — Put the site live on Vercel (free)
+## Step 4 — Vercel ✅ project created, deploys on every push
 
-1. Go to https://vercel.com and log in with GitHub.
-2. Click **Add New → Project**.
-3. Pick the `flipcalc` repo. Click **Import**.
-4. Do not change anything. Do not add anything. Click **Deploy**.
-5. Wait 1–2 minutes. Click **Visit** to see your live site.
+Done in the browser with you: Vercel project **flipcalc** exists under
+your SomanshBhai account, connected to GitHub `SomanshBhai/flipcalc`.
+Live domain: **https://flipcalc-chi.vercel.app**
+(plain `flipcalc.vercel.app` was already taken by someone else).
 
-Done. Your site is live, free, forever-plan ₹0.
+From now on, deploying is automatic: every `git push` to `main`
+builds and publishes in about a minute. Check status at
+https://vercel.com/somansh-bhai/flipcalc/deployments
 
 ## 10-minute deploy checklist
 
-- [ ] `npm run dev` works on your computer
-- [ ] Code uploaded to GitHub
-- [ ] Vercel → Import → Deploy clicked
-- [ ] Live link opens on your phone also
-- [ ] No red error on Vercel page
+- [x] `npm run dev` works on your computer
+- [x] Code uploaded to GitHub (SomanshBhai/flipcalc)
+- [x] Vercel project created + Git connected
+- [ ] Live link opens on your phone also — check https://flipcalc-chi.vercel.app
+- [ ] Search Console sitemap submitted
 
 If Deploy fails: read the red text on Vercel, copy it, and ask for help.
 Do not keep clicking randomly.
@@ -74,7 +75,7 @@ Do not keep clicking randomly.
 Day 1–2:
 
 1. Go to https://search.google.com/search-console
-2. Add property: `https://flipcalc.vercel.app`
+2. Add property: `https://flipcalc-chi.vercel.app`
 3. Submit sitemap: type `sitemap.xml` → Submit.
 4. Google takes 2–6 weeks to show your pages. This is normal. Wait.
 
@@ -86,7 +87,7 @@ Day 3–7:
    > "I made a small free eBay fee calculator because I kept miscalculating
    > my own flips. No signup, it runs in the browser. Feedback welcome if
    > the numbers look off for your category:
-   > https://flipcalc.vercel.app/fee-calculator/ebay"
+   > https://flipcalc-chi.vercel.app/fee-calculator/ebay"
 
    Do not spam many groups. Do not write fake praise. One honest post is good.
 
