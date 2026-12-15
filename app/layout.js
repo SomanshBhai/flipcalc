@@ -36,7 +36,7 @@ export const metadata = {
   // Google Search Console ownership verification (URL-prefix property).
   // Do not remove — Search Console checks this tag to stay verified.
   verification: {
-    google: "kt_xhWiC5SpI9CLwtwb27mM5w1JYy3XYb5MxQRT-Xuk",
+    google: "7waQiRP4rtBVCMDtbqIz2nj09fY0sGqt2JVgabktVXo",
   },
 };
 
