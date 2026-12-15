@@ -33,6 +33,11 @@ export const metadata = {
       "Free fee & profit calculators for resellers, plus EMI, GST, SIP, YouTube and Discord tools. No sign-up. Nothing leaves your browser.",
   },
   robots: { index: true, follow: true },
+  // Google Search Console ownership verification (URL-prefix property).
+  // Do not remove — Search Console checks this tag to stay verified.
+  verification: {
+    google: "kt_xhWiC5SpI9CLwtwb27mM5w1JYy3XYb5MxQRT-Xuk",
+  },
 };
 
 export const viewport = {
